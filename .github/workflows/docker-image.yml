@@ -168,7 +168,7 @@ jobs:
       - name: Checkout CD repo
         uses: actions/checkout@v4
         with:
-          repository: shaikali226/3-Tier-Argo-CI-devsecops
+          repository: shaikali226/3-Tier-Argo-CD-devsecops
           ref: main
           token: ${{ secrets.CD_REPO_TOKEN }}
           path: cd
